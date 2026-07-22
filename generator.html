@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Generate Certificate</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/generator.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="assets/logo.jpeg">
+
+<div>
+
+<h2>Certificate Generator</h2>
+<p>Generate New Certificate</p>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<a href="dashboard.html" class="backBtn">
+<i class="fa-solid fa-arrow-left"></i>
+Dashboard
+</a>
+
+<button onclick="logout()">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</button>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<h1>Generate Certificate</h1>
+
+<form id="certificateForm">
+
+<div class="grid">
+
+<input type="text" id="name" placeholder="Student Name" required>
+
+<select id="relation">
+<option>S/O</option>
+<option>D/O</option>
+</select>
+
+<input type="text" id="father" placeholder="Father's Name" required>
+
+<input type="text" id="college" placeholder="College Name" required>
+
+<input type="text" id="branch" placeholder="Branch" required>
+
+<input type="text" id="year" placeholder="Year" required>
+
+<input type="text" id="enrollment" placeholder="Enrollment Number" required>
+
+<input type="text" id="domain" placeholder="Domain" required>
+
+<input type="text" id="duration" placeholder="Duration" required>
+
+<label>Start Date</label>
+<input type="date" id="startDate" required>
+
+<label>End Date</label>
+<input type="date" id="endDate" required>
+
+<label>Date of Certification</label>
+<input type="date" id="certDate" required>
+
+</div>
+
+<div class="buttons">
+
+<button type="submit">
+<i class="fa-solid fa-floppy-disk"></i>
+Save & Generate
+</button>
+
+<button type="reset">
+Reset
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script src="js/generator.js"></script>
+
+</body>
+</html>

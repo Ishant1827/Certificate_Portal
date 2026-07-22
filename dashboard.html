@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <img src="assets/logo.jpeg" alt="Logo">
+
+        <div>
+
+            <h2>Certificate Generator</h2>
+
+            <p>Admin Dashboard</p>
+
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <span id="adminName"></span>
+
+        <button onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </button>
+
+    </div>
+
+</header>
+
+<main>
+
+<h1>Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2 id="totalStudents">0</h2>
+
+<p>Total Students</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-certificate"></i>
+
+<h2 id="totalCertificates">0</h2>
+
+<p>Total Certificates</p>
+
+</div>
+
+<a href="generator.html" class="card link">
+
+<i class="fa-solid fa-file-circle-plus"></i>
+
+<p>Generate Certificate</p>
+
+</a>
+
+<a href="certificates.html" class="card link">
+
+<i class="fa-solid fa-list"></i>
+
+<p>Certificate List</p>
+
+</a>
+
+</div>
+
+</main>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

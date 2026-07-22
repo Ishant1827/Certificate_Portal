@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Certificates</title>
+
+    <link rel="stylesheet" href="css/dashboard.css" />
+
+    <style>
+      .container {
+        max-width: 1400px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      .search {
+        width: 100%;
+        padding: 14px;
+        font-size: 16px;
+        margin-bottom: 20px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+      }
+
+      th {
+        background: #0b4ea2;
+        color: #fff;
+        padding: 14px;
+      }
+
+      td {
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+        text-align: center;
+      }
+
+      button {
+        padding: 8px 15px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <h2>Certificate List</h2>
+      </div>
+
+      <div class="right">
+        <a href="dashboard.html" class="backBtn">Dashboard</a>
+      </div>
+    </header>
+
+    <div class="container">
+      <input
+        type="text"
+        id="search"
+        class="search"
+        placeholder="Search Name / Enrollment / Certificate ID"
+      />
+
+      <table>
+        <thead>
+          <tr>
+            <th>Certificate ID</th>
+
+            <th>Name</th>
+
+            <th>Enrollment</th>
+
+            <th>Branch</th>
+
+            <th>View</th>
+          </tr>
+        </thead>
+
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <script src="js/certificates.js"></script>
+  </body>
+</html>
