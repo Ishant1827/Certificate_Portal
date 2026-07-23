@@ -105,9 +105,9 @@ body{
 
 #certificateID{
 
-    left:800px;
+    left:790px;
 
-    top:70px;
+    top:85px;
 
     width:250px;
 
@@ -121,9 +121,9 @@ body{
 
 #enrollment{
 
-    left:800px;
+    left:790px;
 
-    top:125px;
+    top:140px;
 
     width:250px;
 
@@ -137,9 +137,9 @@ body{
 
 #date{
 
-    left:110px;
+    left:125px;
 
-    top:352px;
+    top:357px;
 
     width:150px;
 
@@ -216,7 +216,7 @@ body{
 
     text-align:center;
 
-    font-size:22px;
+    font-size:16px;
 
     font-weight:bold;
 
@@ -272,7 +272,7 @@ body{
 
     left:315px;
 
-    top:843px;
+    top:830px;
 
     font-weight: 600;
 
@@ -280,7 +280,7 @@ body{
 
     text-align:center;
 
-    font-size:21px;
+    font-size:22px;
 
     font-family:"Times New Roman",serif;
 
@@ -300,9 +300,9 @@ body{
 
     position:absolute;
 
-    left:725px;
+    left:715px;
 
-    top:843px;
+    top:830px;
 
     width:70px;
 
@@ -310,7 +310,7 @@ body{
 
     text-align:center;
 
-    font-size:21px;
+    font-size:22px;
 
     font-family:"Times New Roman",serif;
 
@@ -358,7 +358,7 @@ body{
 
     left:460px;
 
-    top:950px;
+    top:935px;
 
     font-weight: 600;
 
@@ -384,7 +384,7 @@ body{
 
     left:645px;
 
-    top:950px;
+    top:935px;
 
     font-weight: 600;
 
