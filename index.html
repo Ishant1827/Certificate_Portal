@@ -1,8 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -15,219 +15,145 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
-
 </head>
 
 <body>
 
     <!-- Header -->
-
     <header>
-
         <div class="logo">
-
             <img src="assets/logo.jpeg" alt="Logo">
-
             <div>
-
                 <h2>Certificate Verification Portal</h2>
-
                 <p>Training & Internship Certificate Verification</p>
-
             </div>
-
         </div>
-
-        <a href="admin-login.html" class="admin-btn">
-
-            <i class="fa-solid fa-user-shield"></i>
-
-            Admin Login
-
-        </a>
-
     </header>
 
     <!-- Hero -->
-
     <section class="hero">
-
         <h1>Verify Your Certificate</h1>
 
         <p>
-
             Search your certificate using
-
             <strong>Certificate ID</strong>
-
             or
-
             <strong>Enrollment Number</strong>
-
         </p>
 
         <div class="search-box">
-
             <input type="text"
                 id="searchInput"
                 placeholder="Enter Certificate ID / Enrollment Number">
 
             <button onclick="searchCertificate()">
-
                 <i class="fa-solid fa-magnifying-glass"></i>
-
                 Verify
-
             </button>
-
         </div>
-
     </section>
 
     <!-- Result -->
-
     <section id="resultSection" class="result-section" style="display:none;">
 
         <div class="result-card">
 
             <div class="card-header">
-
                 <i class="fa-solid fa-circle-check"></i>
-
                 <h2>Certificate Details</h2>
-
             </div>
 
             <div class="details">
 
                 <div class="detail-item">
-
                     <span>Name</span>
-
                     <p id="name">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>College</span>
-
                     <p id="college">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Branch</span>
-
                     <p id="branch">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Year</span>
-
                     <p id="year">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Enrollment Number</span>
-
                     <p id="enrollment">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Training Domain</span>
-
                     <p id="domain">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Duration</span>
-
                     <p id="duration">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Start Date</span>
-
                     <p id="startDate">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>End Date</span>
-
                     <p id="endDate">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Certificate ID</span>
-
                     <p id="certificateId">-</p>
-
                 </div>
 
                 <div class="detail-item">
-
                     <span>Date of Certification</span>
-
                     <p id="certificateDate">-</p>
-
                 </div>
 
             </div>
 
+            <!-- View Certificate Only -->
             <div class="buttons">
-
                 <button id="viewBtn">
-
                     <i class="fa-solid fa-eye"></i>
-
                     View Certificate
-
                 </button>
-
-                <button id="downloadBtn">
-
-                    <i class="fa-solid fa-download"></i>
-
-                    Download PDF
-
-                </button>
-
             </div>
 
         </div>
-
     </section>
 
     <!-- Footer -->
+    
+<!-- Footer -->
+<footer class="footer">
 
-    <footer>
+    <div class="powered-by">
+        <span>Designed & Developed by</span>
+        <a href="https://www.techdea.in/" target="_blank">
+            TechDea
+        </a>
+    </div>
 
-        <p>
-
-            © 2026 Certificate Verification Portal. All Rights Reserved.
-
-        </p>
-
-    </footer>
+    <a class="whatsapp-contact"
+       href="https://wa.me/919411862576"
+       target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>9411862576</span>
+    </a>
+</footer>
 
     <script src="js/script.js"></script>
 
 </body>
-
 </html>

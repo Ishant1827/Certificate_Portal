@@ -237,12 +237,63 @@ header{
    FOOTER
 ========================================== */
 
-footer{
-    margin-top:70px;
-    background:#1e293b;
-    color:#fff;
-    text-align:center;
-    padding:20px;
+
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #09090b;
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    color: #a1a1aa;
+    margin-bottom: 15px;
+}
+
+.powered-by {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.powered-by span {
+    color: #d4d4d8;
+}
+
+.powered-by a {
+    color: #a78bfa;
+    font-size: 19px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.whatsapp-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 9px 18px;
+    background: #128c4a;
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.whatsapp-contact:hover {
+    background: #16a34a;
+    transform: translateY(-2px);
+}
+
+.whatsapp-contact i {
+    font-size: 21px;
 }
 
 /* ==========================================

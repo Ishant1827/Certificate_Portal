@@ -49,7 +49,7 @@ if (data.success) {
 
     localStorage.setItem("certificate", JSON.stringify(formData));
 
-    window.open("certificate.html", "_blank");
+    window.location.href = "certificate.html";
 
     document.getElementById("certificateForm").reset();
 
