@@ -358,3 +358,103 @@ header{
 }
 
 }
+
+/* Page Layout */
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Content */
+.hero {
+    flex: 1;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 16px 15px;
+    box-sizing: border-box;
+    background: #09090b;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+}
+
+/* TechDea Branding */
+.powered-by {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    font-size: 13px;
+}
+
+.powered-by span {
+    color: #d4d4d8;
+}
+
+.powered-by a {
+    color: #a78bfa;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* WhatsApp Contact */
+.whatsapp-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 7px 17px;
+    background: #128c4a;
+    color: white;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.whatsapp-contact:hover {
+    background: #16a34a;
+}
+
+.whatsapp-contact i {
+    font-size: 19px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .footer {
+        padding: 14px 10px;
+        gap: 9px;
+    }
+
+    .powered-by {
+        font-size: 12px;
+    }
+
+    .powered-by a {
+        font-size: 16px;
+    }
+
+    .whatsapp-contact {
+        font-size: 13px;
+        padding: 7px 15px;
+    }
+}
